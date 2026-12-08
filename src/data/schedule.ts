@@ -100,7 +100,7 @@ export const SCHEDULE: readonly Game[] = [
     week: 14,
     opponent: 'Chiefs',
     home: true,
-    kickoff: '2026-12-13T16:25:00-05:00',
+    kickoff: '2026-12-13T13:00:00-05:00',
     network: 'FOX',
   },
   {

@@ -24,6 +24,8 @@ export const POSTS: readonly Post[] = [
   { id: '1477717448665145344', title: 'To Chase again vs. KC · 2021' },
   { id: '1930002280855810150', title: 'Burrow to Chase is back' },
   { id: '2104260126420947210', title: 'Opens the scoring at Pittsburgh · 2026' },
+  { id: '2119493537331020126', title: '40-yard TD to Chase in Madrid · 2026' },
+  { id: '2122154199114994162', title: 'Deep shot to Chase vs. Pittsburgh · 2026' },
 
   // Plays: everyone else
   { id: '1873172510394728764', title: 'To Tee Higgins for the win' },
@@ -36,11 +38,13 @@ export const POSTS: readonly Post[] = [
   { id: '1931441029443662289', title: 'Burrow vs. Lamar, 2024' },
   { id: '2104277839864553567', title: 'Circus catch ties it before half · 2026' },
   { id: '2104292506850521531', title: '4th-down TD gives Bengals the lead · 2026' },
+  { id: '2119454721022820630', title: 'Finds Higgins for six in Madrid · 2026' },
 
   // Plays: on the run
   { id: '1845625857785663983', title: '47-yard TD run at 19.86 mph' },
   { id: '1467575059506085890', title: 'Six-yard rushing TD' },
   { id: '1850592879632322901', title: 'The 34.9-yard scramble' },
+  { id: '2117007498645500237', title: 'Walk-off TD run beats Titans in OT · 2026' },
 
   // Film room
   { id: '1857068910035468308', title: '6.5 minutes of deep-ball dimes' },
@@ -56,6 +60,7 @@ export const POSTS: readonly Post[] = [
   { id: '1477769046057631747', title: 'Cigar celebrations never get old' },
   { id: '1612208840967176194', title: 'Cigar Joe is back' },
   { id: '1216964870299623424', title: 'Walking out with a cigar · LSU' },
+  { id: '2117341769247666606', title: 'Sideline reaction after the OT win · 2026' },
 
   // Joe Cool
   { id: '1599495049150013440', title: 'The glasses are back' },
@@ -73,6 +78,7 @@ export const POSTS: readonly Post[] = [
   { id: '1863237638892708047', title: '9 has arrived' },
   { id: '1575602013366362122', title: 'Rate the fit' },
   { id: '1988290758873673985', title: 'The fit for Pitt' },
+  { id: '2122104228328214845', title: 'Sunday Night Fits before Steelers · 2026' },
 
   // Honors
   { id: '1887684200163168697', title: 'Joe Burrow stuns · NFL Honors' },
